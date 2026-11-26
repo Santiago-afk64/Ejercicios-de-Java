@@ -1,20 +1,16 @@
 import java.util.Scanner;
 
-public class IncrementoSalarial {
+public class Incremento_Salario {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        double S = 0.0;
-        int A = 0;
+        double S = sc.nextDouble();
+        int A = sc.nextInt();
 
-        // Ejercicio: pseudocódigo Incremento salarial anual
-        // Fuente: ZIP original
-        // Variables y datos del problema
-        // Proceso y cálculos
         S = 1500;
         A = 1;
         while (A <= 6) {
             S = S * 1.10;
-            // Entrada de datos y validaciones
+
             System.out.println(String.valueOf("Salario al finalizar el año ") + String.valueOf(A) + String.valueOf(": $") + String.valueOf(S));
             A = A + 1;
         }

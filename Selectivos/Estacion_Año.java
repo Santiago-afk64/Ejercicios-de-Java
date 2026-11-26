@@ -1,23 +1,15 @@
 import java.util.Scanner;
 
-public class EstacionAño {
+public class Estacion_Año {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int MES = 0;
-        int DIA = 0;
-        int DM = 0;
         String EST = "";
 
-        // Ejercicio: Determinación de estación del año
-        // Fuente: ZIP original
-        // Variables y datos del problema
-        // Entrada de datos y validaciones
         System.out.println(String.valueOf("Ingrese el mes (1 a 12):"));
-        MES = sc.nextInt();
+        int MES = sc.nextInt();
         System.out.println(String.valueOf("Ingrese el dia:"));
-        DIA = sc.nextInt();
-        // Proceso y cálculos
-        DM = 31;
+        int DIA = sc.nextInt();
+        int DM = 31;
         if (MES == 4  ||  MES == 6  ||  MES == 9  ||  MES == 11) {
             DM = 30;
         } else {
@@ -45,6 +37,4 @@ public class EstacionAño {
         }
         sc.close();
     }
-    
-    
 }

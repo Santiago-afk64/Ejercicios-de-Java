@@ -1,20 +1,18 @@
 import java.util.Scanner;
 
-public class DecimalABinario {
+public class DecimalBinario {
 static String concat(Object a, Object b) { return String.valueOf(a) + String.valueOf(b); }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-                int NUM = 0;
-        int RES = 0;
-        String BIN = "";
+        int NUM = sc.nextInt();
+        int RES = sc.nextInt();
+        String BIN = sc.next();
+        NUM = 0;
+        RES = 0;
+        BIN = "";
 
-        // Ejercicio: Conversión de base decimal a binario (método manual)
-        // Fuente: ZIP original
-        // Variables y datos del problema
-        // Entrada de datos y validaciones
         System.out.println(String.valueOf("Ingrese un numero entero decimal no negativo:"));
         NUM = sc.nextInt();
-        // Proceso y cálculos
         while (NUM < 0) {
             System.out.println(String.valueOf("El numero debe ser no negativo"));
             System.out.println(String.valueOf("Ingrese un numero entero decimal no negativo:"));
